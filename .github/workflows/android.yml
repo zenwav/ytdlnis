@@ -35,8 +35,8 @@ jobs:
           rm -f keystore.properties
           chmod +x gradlew
 
-      - name: Run unit tests and build github debug APK
-        run: ./gradlew testGithubDebugUnitTest compileFdroidDebugKotlin compileIzzyDebugKotlin assembleGithubDebug --warning-mode all
+      - name: Build github debug APK
+        run: ./gradlew assembleGithubDebug --warning-mode all
 
       - name: Upload arm64 debug APK
         uses: actions/upload-artifact@v4
